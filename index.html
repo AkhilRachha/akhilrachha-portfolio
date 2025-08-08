@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAS Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" sizes="192x192" href="/pictures/logo.jpg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <ul class="nav-menu nav-left">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#tech-stack" class="nav-link">Tech Stack</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#hobbies" class="nav-link">Hobbies</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-logo nav-right">
+                <a href="https://www.instagram.com/akhil_rachha/">Instagram</a>
+                <img src="/pictures/profile.jpg" alt="Rachha Akhil Sai" class="avatar-photo-navbar" />
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="particles-bg" id="hero-particles"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-inline-avatar">
+                        <h1 class="hero-title">
+                            Hi, I'm <span class="highlight">Rachha Akhil Sai</span> 👋
+                        </h1>
+                    </div>
+                    <h2 class="hero-subtitle">
+                       Aspiring software developer with practical experience in Python, Java, C, and JavaScript.
+                    </h2>
+                    <p class="hero-location">
+                        <i class="fas fa-map-marker-alt"></i> Hyderabad, Telangana
+                    </p>
+                    <p class="hero-tagline">
+                        "Eager to contribute strong problem-solving skills and grow in a dynamic team environment."
+                    </p>
+                    <div class="hero-contact">
+                        <a href="mailto:akhilrachha29@gmail.com" class="contact-btn">
+                            <i class="fas fa-envelope"></i> akhilrachha29@gmail.com
+                        </a>
+                    </div>
+                    <a href="https://drive.google.com/file/d/14POMTzh7dM2hlQBylQ-8BhdwSIBgeVwA/view?usp=sharing" class="resume-btn" download>
+                        <i class="fas fa-file-view"></i> View Resume
+                    </a><br></br>
+                    <div class="social-links">
+                        <a href="https://github.com/AkhilRachha" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://linkedin.com/in/akhil-rachha-3133112ba" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Wavy SVG Shape Divider -->
+        <div class="hero-divider">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="namehttp://www.w3.org/2000/svg" style="display:block;width:100%;height:80px;">
+                <defs>
+                    <linearGradient id="heroWaveGradient" x1="0" y1="0" x2="1440" y2="120" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#181a20" stop-opacity="0.98"/>
+                        <stop offset="1" stop-color="#000" stop-opacity="0.98"/>
+                    </linearGradient>
+                </defs>
+                <path d="M0,80 C360,160 1080,0 1440,80 L1440,120 L0,120 Z" fill="url(#heroWaveGradient)"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Avatar Modal Popup -->
+    <div id="avatar-modal" class="avatar-modal">
+        <div class="avatar-modal-overlay"></div>
+        <div class="avatar-modal-content">
+            <button class="avatar-modal-close" id="avatar-modal-close">&times;</button>
+            <img src="/pictures/profile.jpg" alt="Rachha Akhil Sai" class="avatar-modal-photo" />
+        </div>
+    </div>
+
+    <!-- Tech Stack Section -->
+<section id="tech-stack" class="tech-stack">
+    <div class="particles-bg" id="techstack-particles"></div>
+    <div class="container">
+        <h2 class="section-title">
+            <i class="fas fa-tools"></i> Tech Stack
+        </h2>
+        <div class="techstack-grid">
+            <div class="techstack-category">
+                <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                <div class="techstack-items">
+                    <div class="techstack-item" title="Python">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />
+                        <span>Python</span>
+                    </div>
+                    <div class="techstack-item" title="C">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" />
+                        <span>C</span>
+                    </div>
+                    <div class="techstack-item" title="Core Java">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Core Java" />
+                        <span>Core Java</span>
+                    </div>
+                    <div class="techstack-item" title="R">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" alt="R" />
+                        <span>R</span>
+                    </div>
+                </div>
+            </div>
+            <div class="techstack-category">
+                <h3><i class="fas fa-database"></i> Databases & Web</h3>
+                <div class="techstack-items">
+                    <div class="techstack-item" title="HTML">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" />
+                        <span>HTML</span>
+                    </div>
+                    <div class="techstack-item" title="CSS">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" />
+                        <span>CSS</span>
+                    </div>
+                    <div class="techstack-item" title="JavaScript">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="techstack-item" title="Node.js">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+                        <span>Node.js</span>
+                    </div>
+                    <div class="techstack-item" title="MySQL">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" />
+                        <span>MySQL</span>
+                    </div>
+                    <div class="techstack-item" title="MongoDB">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" />
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+            </div>
+            <div class="techstack-category">
+                <h3><i class="fas fa-brain"></i> Data Science & ML</h3>
+                <div class="techstack-items">
+                    <div class="techstack-item" title="Machine Learning">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="ML" />
+                        <span>Machine Learning</span>
+                    </div>
+                    <div class="techstack-item" title="Data Structures (Python)">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Data Structures" />
+                        <span>Data Structures</span>
+                    </div>
+                </div>
+            </div>
+            <div class="techstack-category">
+                <h3><i class="fas fa-database"></i> Big Data</h3>
+                <div class="techstack-items">
+                    <div class="techstack-item" title="Hadoop">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hadoop/hadoop-original.svg" alt="Hadoop" />
+                        <span>Hadoop</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- SVG Divider -->
+    <!-- Removed divider for a seamless transition -->
+
+    <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+        <h2 class="section-title">
+            <i class="fas fa-briefcase"></i> Projects
+        </h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3 class="project-title">Movie Recommendation System</h3>
+                    <div class="project-links">
+                        <a href="https://github.com/AkhilRachha/Movie-Recommendation-System" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-badges">
+                    <span class="tech-badge">HTML</span>
+                    <span class="tech-badge">CSS</span>
+                    <span class="tech-badge">JavaScript</span>
+                </div>
+                <p class="project-tagline">A stylish and responsive web app to recommend trending movies.</p>
+                <ul class="project-features">
+                    <li>Enabled movie search by title and dynamic loading of popular titles by default.</li>
+                    <li>Displayed color-coded ratings and animated movie overviews on hover.</li>
+                    <li>Built using HTML5, CSS3, and modern JavaScript (ES6+).</li>
+                    <li>Optimized for cross-device responsiveness with a clean and interactive UI.</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-icon">
+                        <i class="fas fa-ambulance"></i>
+                    </div>
+                    <h3 class="project-title">Emergency Dispatch Vehicle</h3>
+                    <div class="project-links">
+                        <a href="https://github.com/AkhilRachha/Emergency-Dispatch-Vehicle" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-badges">
+                    <span class="tech-badge">C</span>
+                    <span class="tech-badge">Dijkstra's Algorithm</span>
+                    <span class="tech-badge">Data Structures</span>
+                </div>
+                <p class="project-tagline">A console-based ambulance dispatch system to find optimal routes in a simulated city.</p>
+                <ul class="project-features">
+                    <li>Implemented Dijkstra's algorithm to calculate the shortest path, factoring in both distance and traffic.</li>
+                    <li>Features a basic user authentication system (sign-up and login).</li>
+                    <li>Provides a fare estimation based on the calculated distance.</li>
+                    <li>Allows for dynamic rerouting to an alternative hospital in case of emergencies.</li>
+                    <li>Saves booking details, including source, destination, fare, date, and time, to a text file.</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <div class="project-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3 class="project-title">Detection of Diabetic Retinopathy Using Machine Learning</h3>
+                    <div class="project-links">
+                        <a href="https://github.com/AkhilRachha/Detection-of-Diabetic-Retinopathy" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-badges">
+                    <span class="tech-badge">Python</span>
+                    <span class="tech-badge">VGG16</span>
+                    <span class="tech-badge">Machine Learning</span>
+                </div>
+                <p class="project-tagline">A web application to detect diabetic retinopathy from retina images.</p>
+                <ul class="project-features">
+                    <li>Developed a web application to detect diabetic retinopathy using a fine-tuned VGG16 model.</li>
+                    <li>Classified images into four severity levels: No DR, Mild, Moderate, and ErrorData.</li>
+                    <li>Applied class-weighting and data augmentation to improve model robustness.</li>
+                    <li>Displayed performance metrics such as accuracy, precision, recall, F1-score, and confusion matrix.</li>
+                </ul>
+            </div>
+            <div class="project-card">
+    <div class="project-header">
+        <div class="project-icon">
+            <i class="fas fa-car"></i>
+        </div>
+        <h3 class="project-title">Car Parking Management System</h3>
+        <div class="project-links">
+            <a href="https://github.com/AkhilRachha/Car-Parking-Management-System" target="_blank" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+    </div>
+    <div class="project-badges">
+        <span class="tech-badge">HTML</span>
+        <span class="tech-badge">CSS</span>
+        <span class="tech-badge">JavaScript</span>
+        <span class="tech-badge">PHP</span>
+        <span class="tech-badge">MySQL</span>
+    </div>
+    <p class="project-tagline">
+        A web application to efficiently manage car, parking space, and slot details with secure administrative control.
+    </p>
+    <ul class="project-features">
+        <li>Implemented a search functionality allowing administrators to quickly locate car details based on the owner’s name.</li>
+        <li>Developed a feature to list all parked vehicles with complete entry and exit timings, car details, and unique token numbers for accurate tracking.</li>
+        <li>Designed a dashboard to display real-time parking slot status, including total slots, booked slots, and available space.</li>
+        <li>Enabled record updates upon vehicle exit to maintain accurate and up-to-date parking data.</li>
+    </ul>
+</div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+    <div class="container">
+        <h2 class="section-title">
+            <i class="fas fa-graduation-cap"></i> Education
+        </h2>
+        <div class="education-timeline">
+            <div class="education-item">
+                <div class="education-icon"><i class="fas fa-university"></i></div>
+                <div class="education-content">
+                    <div class="education-header">
+                        <span class="education-degree">B.Tech</span>
+                        <span class="education-year">Graduating 2026</span>
+                    </div>
+                    <h3 class="education-institution">Sreyas Institute of Engineering and Technology</h3>
+                    <div class="education-badge">Computer Science and Engineering (Data Science)</div>
+                    <div class="education-achievement">CGPA: <span>8.2</span></div>
+                </div>
+            </div>
+            <div class="education-item">
+                <div class="education-icon"><i class="fas fa-school"></i></div>
+                <div class="education-content">
+                    <div class="education-header">
+                        <span class="education-degree">Intermediate</span>
+                        <span class="education-year">2020 – 2022</span>
+                    </div>
+                    <h3 class="education-institution">Sri Chaitanya Junior College</h3>
+                    <div class="education-badge">MPC</div>
+                    <div class="education-achievement">Percentage: <span>92.1%</span></div>
+                </div>
+            </div>
+            <div class="education-item">
+                <div class="education-icon"><i class="fas fa-user-graduate"></i></div>
+                <div class="education-content">
+                    <div class="education-header">
+                        <span class="education-degree">Schooling</span>
+                        <span class="education-year">2020</span>
+                    </div>
+                    <h3 class="education-institution">St Joseph Public School</h3>
+                    <div class="education-badge">Indian Certificate of Secondary Education</div>
+                    <div class="education-achievement">Percentage: <span>73.3%</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Certifications Section -->
+<section id="certifications" class="certifications">
+    <div class="container">
+        <h2 class="section-title">
+            <i class="fas fa-certificate"></i> Certifications
+        </h2>
+        <div class="certifications-grid">
+            <a href="https://www.hackerrank.com/certificates/iframe/ce4e341f610b" target="_blank" class="certification-card">
+                <div class="certification-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" />
+                </div>
+                <div class="certification-title">Hacker Rank - Java</div>
+                <div class="certification-provider">HackerRank</div>
+            </a>
+            <a href="https://www.credly.com/badges/1bd2b3a8-2c37-4087-acb5-dc1ee0774ecc/public_url" target="_blank" class="certification-card">
+                <div class="certification-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />
+                </div>
+                <div class="certification-title">IBM Python for Data Science</div>
+                <div class="certification-provider">IBM</div>
+            </a>
+            <a href="https://share.google/dYZQ3Cc9XKa2ezw3y" target="_blank" class="certification-card">
+                <div class="certification-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="DBMS" />
+                </div>
+                <div class="certification-title">Scalar DBMS</div>
+                <div class="certification-provider">Scalar</div>
+            </a>
+            <a href="https://www.credly.com/badges/a4a86e42-6f21-4f61-99c0-77add9608b9e/public_url" target="_blank" class="certification-card">
+                <div class="certification-icon">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo_blue_2016.svg" alt="Cisco" />
+                </div>
+                <div class="certification-title">Cisco Data Analytics</div>
+                <div class="certification-provider">Cisco</div>
+            </a>
+            <a href="https://www.udemy.com/certificate/UC-6a4f910c-c2fe-4f8c-b0ea-9b0e5259f4a0/" target="_blank" class="certification-card">
+                <div class="certification-icon">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+                </div>
+                <div class="certification-title">Udemy JavaScript</div>
+                <div class="certification-provider">Udemy</div>
+            </a>
+        </div>
+    </div>
+</section>
+
+    <!-- Languages Section -->
+    <section id="languages" class="languages">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-language"></i> Languages
+            </h2>
+            <div class="languages-badges">
+                <span class="language-badge">
+                    <span class="flag-icon">🇬🇧</span> English
+                </span>
+                <span class="language-badge">
+                    <span class="flag-icon">🇮🇳</span> Hindi
+                </span>
+                <span class="language-badge">
+                    <span class="flag-icon">🇮🇳</span> Telugu
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="hobbies">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-heart"></i> Hobbies
+            </h2>
+            <div class="hobbies-badges">
+                <span class="hobby-badge"><i class="fas fa-plane-departure"></i> Traveling</span>
+                <span class="hobby-badge"><i class="fas fa-music"></i> Music</span>
+                <span class="hobby-badge"><i class="fas fa-gamepad"></i> Gaming</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-envelope"></i> Contact Me
+            </h2>
+            <div class="contact-badges-grid">
+                <div class="contact-badge">
+                    <i class="fas fa-envelope"></i>
+                    <div class="contact-badge-info">
+                        <span class="contact-badge-label">Email</span>
+                        <a href="mailto:akhilrachha29@gmail.com">akhilrachha29@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-badge">
+                    <i class="fab fa-instagram"></i>
+                    <div class="contact-badge-info">
+                        <span class="contact-badge-label">Instagram</span>
+                        <a href="https://www.instagram.com/akhil_rachha/" target="_blank">akhil_rachha</a>
+                    </div>
+                </div>
+                <div class="contact-badge">
+                    <i class="fab fa-github"></i>
+                    <div class="contact-badge-info">
+                        <span class="contact-badge-label">GitHub</span>
+                        <a href="https://github.com/AkhilRachha" target="_blank">AkhilRachha</a>
+                    </div>
+                </div>
+                <div class="contact-badge">
+                    <i class="fab fa-linkedin"></i>
+                    <div class="contact-badge-info">
+                        <span class="contact-badge-label">LinkedIn</span>
+                        <a href="https://linkedin.com/in/akhil-rachha-3133112ba" target="_blank">AkhilRachha</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Rachha Akhil Sai. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
